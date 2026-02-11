@@ -2,8 +2,8 @@
 import { GoogleGenAI, Type } from "@google/genai";
 import { Question, GradingResult } from "./types";
 
-// Always use named parameter for apiKey and obtain from process.env.API_KEY
-const ai = new GoogleGenAI({ apiKey: process.env.API_KEY });
+// Always use named parameter for apiKey and obtain from process.env.GEMINI_API_KEY
+const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY });
 
 export async function gradeAnswer(question: Question, context: string, userAnswer: string): Promise<GradingResult> {
   // Use gemini-3-flash-preview for basic/complex text evaluation
