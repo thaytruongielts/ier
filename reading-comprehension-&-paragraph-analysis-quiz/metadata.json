@@ -1,0 +1,5 @@
+{
+  "name": "Reading Comprehension & Paragraph Analysis Quiz",
+  "description": "An interactive 12-question reading quiz that evaluates paragraph analysis, classification, and heading identification skills using Gemini AI for intelligent grading.",
+  "requestFramePermissions": []
+}
